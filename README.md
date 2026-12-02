@@ -24,7 +24,7 @@ pip install bitarray
 
 ## الكلمات اللي بتضيفها
 
-**960 عنصراً عربياً** (الدوال: 955، الثوابت: 5).
+**959 عنصراً عربياً** (الدوال: 954، الثوابت: 5).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -550,7 +550,6 @@ pip install bitarray
 | `بت_اراي_تيست_بيتاري_ملف_تيستس_تيست_توفيل_يمبتي` | `bitarray.test_bitarray.FileTests.test_tofile_empty` | دالة |
 | `بت_اراي_تيست_بيتاري_ملف_تيستس_تيست_شيلف` | `bitarray.test_bitarray.FileTests.test_shelve` | دالة |
 | `بت_اراي_تيست_بيتاري_ملف_تيستس_تيست_فروم_لارج_فيليس` | `bitarray.test_bitarray.FileTests.test_from_large_files` | دالة |
-| `بت_اراي_تيست_بيتاري_ملف_تيستس_تيست_فرومبيتيس_ينفاليد_ريدير` | `bitarray.test_bitarray.FileTests.test_frombytes_invalid_reader` | دالة |
 | `بت_اراي_تيست_بيتاري_ملف_تيستس_تيست_فرومفيل_بايتات_IO` | `bitarray.test_bitarray.FileTests.test_fromfile_BytesIO` | دالة |
 | `بت_اراي_تيست_بيتاري_ملف_تيستس_تيست_فرومفيل_فو` | `bitarray.test_bitarray.FileTests.test_fromfile_Foo` | دالة |
 | `بت_اراي_تيست_بيتاري_ملف_تيستس_تيست_فرومفيل_مدّد_يكسيستينج` | `bitarray.test_bitarray.FileTests.test_fromfile_extend_existing` | دالة |
