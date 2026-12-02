@@ -531,7 +531,6 @@ BITARRAY_FUNCS = {
     "بت_اراي_تيست_بيتاري_ملف_تيستس_تيست_توفيل_يمبتي": "bitarray.test_bitarray.FileTests.test_tofile_empty",
     "بت_اراي_تيست_بيتاري_ملف_تيستس_تيست_شيلف": "bitarray.test_bitarray.FileTests.test_shelve",
     "بت_اراي_تيست_بيتاري_ملف_تيستس_تيست_فروم_لارج_فيليس": "bitarray.test_bitarray.FileTests.test_from_large_files",
-    "بت_اراي_تيست_بيتاري_ملف_تيستس_تيست_فرومبيتيس_ينفاليد_ريدير": "bitarray.test_bitarray.FileTests.test_frombytes_invalid_reader",
     "بت_اراي_تيست_بيتاري_ملف_تيستس_تيست_فرومفيل_بايتات_IO": "bitarray.test_bitarray.FileTests.test_fromfile_BytesIO",
     "بت_اراي_تيست_بيتاري_ملف_تيستس_تيست_فرومفيل_فو": "bitarray.test_bitarray.FileTests.test_fromfile_Foo",
     "بت_اراي_تيست_بيتاري_ملف_تيستس_تيست_فرومفيل_مدّد_يكسيستينج": "bitarray.test_bitarray.FileTests.test_fromfile_extend_existing",
